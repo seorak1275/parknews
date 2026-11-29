@@ -1,9 +1,9 @@
 {
   "month": "2026-11",
-  "days": 28,
+  "days": 29,
   "from": "2026-11-01",
-  "to": "2026-11-28",
-  "generatedAt": "2026-11-28T18:53:42.563Z",
+  "to": "2026-11-29",
+  "generatedAt": "2026-11-29T17:45:15.229Z",
   "kr": {
     "rows": [
       {
@@ -448,7 +448,7 @@
       },
       {
         "title": "사천시, 국립공원공단과 손잡고 해양관광 기반 넓힌다",
-        "reports": 13,
+        "reports": 14,
         "press": [
           "국제뉴스",
           "쿠키뉴스",
@@ -808,6 +808,64 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1QmVJV0U0NlViOTBZbTlxc3FWc1dxcGdZbTVDdFlNOXZMaDNCWVBWMlFnZ0ZKZzNnc3FRTmxmMGlnQTJPaHRORjJNcVhKQ1lkNjFodHNiQWR1T3RRUzZwSGhNZXBUZmZ6aEJj?oc=5"
       },
       {
+        "title": "금정산 국립공원서 멸종위기종·산지습지 추가 발견",
+        "reports": 8,
+        "press": [
+          "KBS 뉴스",
+          "연합뉴스",
+          "부산경남대표방송 KNN 뉴스",
+          "뉴시스",
+          "재경일보",
+          "핫콘뉴스",
+          "동아일보",
+          "연합뉴스TV"
+        ],
+        "outletCount": 8,
+        "articles": [
+          {
+            "title": "금정산 국립공원서 멸종위기종·산지습지 추가 발견",
+            "press": "KBS 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xV3lmeE1LMnRwbWJFOEtzNkhQYi16empNenhpTTBGMm5fZ1B6ZDNFX2ZhUEQxT3lZR3lYMVotWm8zcUJMQmxkN3ZDM3daaVc5WlphcDRmeXJGZEk?oc=5"
+          },
+          {
+            "title": "금정산 국립공원서 멸종위기종 6종·산지습지 11곳 추가 발견",
+            "press": "연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WkNqVFQ5RkY2TFdyOWlpdkhfUXBZZFdWMWdNMHoxTjNWVks5UVdmSUQ2bllGeUhzMzJlbkdhOFpGdTlyYmw0Z1VZc0hJRTVXMUFjdGxET2dYR0XSAWBBVV95cUxNUm8ySGMtb1YzNTNsZ3ltMElaZ3REQm4yX2ZwLWlVR2dBbDlSbDY0M3AxLVJacEFNNFlna2VZdHMtU3BEUnRuU1ctRmRsYnllZHZJMXExdXRRUU9PcXpCUHM?oc=5"
+          },
+          {
+            "title": "멸종위기종 6종 더 찾았다...'생태보고' 금정산",
+            "press": "부산경남대표방송 KNN 뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NVU9hWVFUekpQZUVfOE5HV2dzRWZpaWJpVzRicGtkWEU2RGpIbk50T3AtZ3NuRVppOF9vYXZuV0ZGcXR4LWJfODFjMzlyUE5PQWhoNw?oc=5"
+          },
+          {
+            "title": "금정산국립공원서 습지 11곳·멸종위기종 6종 추가 확인",
+            "press": "뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xY3UzNmZvTEk2a1ZwaGdENlBXa3BYYmwyMG1qUnY5T2kwLVRmUFFkdERtREFoR0JTRmg3dWZRR3Y1UTJySTYxY1hycU82TGtwOXlaODhKZ3NudWpKSDJPdNIBeEFVX3lxTFBUYU5UMFdrSzc2ZVFaeW9SZ3hrN0MtWUhXOE1LbGRicTNzcnlja0FQcmxxaDQyOVJzVEszcnBWcTNuRU1CU1FOYVk2NmhWVm5PVFhrUGItUktIajJRRXZXVFl0cUZlbDNsbEhfREVmcFdEZDIxZWlrVA?oc=5"
+          },
+          {
+            "title": "금정산 멸종위기종 6종 추가…생물 2644종 서식 확인 : 사회",
+            "press": "재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zbWFNQzE3TFZtbGlLbXdkMUl6YlRXd2V3cnBmbHhMYjRvSzZnMlZTXzRkRThFT2dDWWdoYnVwQWstSHgxcnF4OXFHQQ?oc=5"
+          },
+          {
+            "title": "금정산서 멸종위기종 6종 추가 발견",
+            "press": "핫콘뉴스",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42YUtVTzIwQ215cGY5TGRkdC0yeERLcHRSN3dfNTZJRC1nMmZRQmRpN3NVQkF1bHRoSUJXQWJ4cWJ1NUk1bGpXNUZzWkN1Mkwyekx4V01UclZwcnpoQ2o1NUxlVW00ZlJFMEVR0gFvQVVfeXFMTkdqdndFdU9MaW52Y2EzanZMMDJEUGlDQnRzNy01NGUtV1VTdnVFdmRONGJCWWlwV2VyTUg0b0tJb0dkMGpNMmpjU1YwMWkzbzBmM3QxZl9ROEE3S2ZWOW1mQThBblFKNHVxT1lyQW5n?oc=5"
+          },
+          {
+            "title": "부산 금정산 국립공원에서 멸종위기종-습지 추가 발견",
+            "press": "동아일보",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpSVpWamlxQzUtLWRnenliWURzVzFSckc1aklDVU1hSGhfSlpqS0hmNnRUMXRrdzhhMjFLX2FTU0N0YWxSTGY4V2JpSzVkSEw0MU9vMXo2NXdZcnktYmNZcHljcnMtRTE0eW1SYVFRSzRDc0VIb0HSAWZBVV95cUxPdXBiajJTMWJNRnUtUGhoQkZtM0NBczRCQ2g5WnNGekJwNXhKaE51RFdCd3RWUENUVWs3ald6R3IwNXRNOWw3a3dMY0R6WWtGZ0ZCNVYzb0RuWTdiUGxXeFk0c3Z2eHc?oc=5"
+          },
+          {
+            "title": "’국립공원’ 금정산 첫 조사…멸종위기종 6종 추가",
+            "press": "연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05bnJVVE9ZLTViMU9mRXI1NEp2SVU3MENGZS1zOXhtQkU5LU1SaTROaGZURGtObTNpc1JhUDh1YWlzQ0hKbXRXQkR1N1BuMTdoUnRsYXFCYVhGUkI4SGg3emc5UEszdkU?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xV3lmeE1LMnRwbWJFOEtzNkhQYi16empNenhpTTBGMm5fZ1B6ZDNFX2ZhUEQxT3lZR3lYMVotWm8zcUJMQmxkN3ZDM3daaVc5WlphcDRmeXJGZEk?oc=5"
+      },
+      {
         "title": "\"산불 예방\" 경주국립공원, 15일부터 한 달 탐방로 10곳 통제",
         "reports": 7,
         "press": [
@@ -910,58 +968,6 @@
           }
         ],
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52S0l2Wm1HRFMwYnlDcGpxQWdJdWdic3BYYWQwMk9aZFVvUHE2ZTNfTDV1NkJWRms3TlpOWW9jV0NqMDZsUlFwcGVQSFlrWmJuczZhU3FfdEE?oc=5"
-      },
-      {
-        "title": "금정산 국립공원서 멸종위기종·산지습지 추가 발견",
-        "reports": 7,
-        "press": [
-          "KBS 뉴스",
-          "연합뉴스",
-          "부산경남대표방송 KNN 뉴스",
-          "뉴시스",
-          "재경일보",
-          "핫콘뉴스",
-          "동아일보"
-        ],
-        "outletCount": 7,
-        "articles": [
-          {
-            "title": "금정산 국립공원서 멸종위기종·산지습지 추가 발견",
-            "press": "KBS 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xV3lmeE1LMnRwbWJFOEtzNkhQYi16empNenhpTTBGMm5fZ1B6ZDNFX2ZhUEQxT3lZR3lYMVotWm8zcUJMQmxkN3ZDM3daaVc5WlphcDRmeXJGZEk?oc=5"
-          },
-          {
-            "title": "금정산 국립공원서 멸종위기종 6종·산지습지 11곳 추가 발견",
-            "press": "연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WkNqVFQ5RkY2TFdyOWlpdkhfUXBZZFdWMWdNMHoxTjNWVks5UVdmSUQ2bllGeUhzMzJlbkdhOFpGdTlyYmw0Z1VZc0hJRTVXMUFjdGxET2dYR0XSAWBBVV95cUxNUm8ySGMtb1YzNTNsZ3ltMElaZ3REQm4yX2ZwLWlVR2dBbDlSbDY0M3AxLVJacEFNNFlna2VZdHMtU3BEUnRuU1ctRmRsYnllZHZJMXExdXRRUU9PcXpCUHM?oc=5"
-          },
-          {
-            "title": "멸종위기종 6종 더 찾았다...'생태보고' 금정산",
-            "press": "부산경남대표방송 KNN 뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NVU9hWVFUekpQZUVfOE5HV2dzRWZpaWJpVzRicGtkWEU2RGpIbk50T3AtZ3NuRVppOF9vYXZuV0ZGcXR4LWJfODFjMzlyUE5PQWhoNw?oc=5"
-          },
-          {
-            "title": "금정산국립공원서 습지 11곳·멸종위기종 6종 추가 확인",
-            "press": "뉴시스",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xY3UzNmZvTEk2a1ZwaGdENlBXa3BYYmwyMG1qUnY5T2kwLVRmUFFkdERtREFoR0JTRmg3dWZRR3Y1UTJySTYxY1hycU82TGtwOXlaODhKZ3NudWpKSDJPdNIBeEFVX3lxTFBUYU5UMFdrSzc2ZVFaeW9SZ3hrN0MtWUhXOE1LbGRicTNzcnlja0FQcmxxaDQyOVJzVEszcnBWcTNuRU1CU1FOYVk2NmhWVm5PVFhrUGItUktIajJRRXZXVFl0cUZlbDNsbEhfREVmcFdEZDIxZWlrVA?oc=5"
-          },
-          {
-            "title": "금정산 멸종위기종 6종 추가…생물 2644종 서식 확인 : 사회",
-            "press": "재경일보",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zbWFNQzE3TFZtbGlLbXdkMUl6YlRXd2V3cnBmbHhMYjRvSzZnMlZTXzRkRThFT2dDWWdoYnVwQWstSHgxcnF4OXFHQQ?oc=5"
-          },
-          {
-            "title": "금정산서 멸종위기종 6종 추가 발견",
-            "press": "핫콘뉴스",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42YUtVTzIwQ215cGY5TGRkdC0yeERLcHRSN3dfNTZJRC1nMmZRQmRpN3NVQkF1bHRoSUJXQWJ4cWJ1NUk1bGpXNUZzWkN1Mkwyekx4V01UclZwcnpoQ2o1NUxlVW00ZlJFMEVR0gFvQVVfeXFMTkdqdndFdU9MaW52Y2EzanZMMDJEUGlDQnRzNy01NGUtV1VTdnVFdmRONGJCWWlwV2VyTUg0b0tJb0dkMGpNMmpjU1YwMWkzbzBmM3QxZl9ROEE3S2ZWOW1mQThBblFKNHVxT1lyQW5n?oc=5"
-          },
-          {
-            "title": "부산 금정산 국립공원에서 멸종위기종-습지 추가 발견",
-            "press": "동아일보",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpSVpWamlxQzUtLWRnenliWURzVzFSckc1aklDVU1hSGhfSlpqS0hmNnRUMXRrdzhhMjFLX2FTU0N0YWxSTGY4V2JpSzVkSEw0MU9vMXo2NXdZcnktYmNZcHljcnMtRTE0eW1SYVFRSzRDc0VIb0HSAWZBVV95cUxPdXBiajJTMWJNRnUtUGhoQkZtM0NBczRCQ2g5WnNGekJwNXhKaE51RFdCd3RWUENUVWs3ald6R3IwNXRNOWw3a3dMY0R6WWtGZ0ZCNVYzb0RuWTdiUGxXeFk0c3Z2eHc?oc=5"
-          }
-        ],
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xV3lmeE1LMnRwbWJFOEtzNkhQYi16empNenhpTTBGMm5fZ1B6ZDNFX2ZhUEQxT3lZR3lYMVotWm8zcUJMQmxkN3ZDM3daaVc5WlphcDRmeXJGZEk?oc=5"
       },
       {
         "title": "국립공원공단, 11월 1일부터 45일간 ‘가을철 산불 예방 총력 대응'",
@@ -1956,6 +1962,34 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFazFMRjVtOVlCVGUzbzc4VEZJal9kVThHWFczQVpmTnhWVEdpSWVESEZZNkVoUG9heWlNbEJ6aEtKc08xNXZCTUlZY0dISWUtbUJ3VXA0VndTQjjSAVZBVV95cUxQWHVqS1dld0dRX2pOLUI0eThZdmN5akk3LVY3S01iRFFYbl9OVVF5OVVPNWFEa1JEeV85M1VUT1g4WDRpdTJqR1FXTmVlc0ZjWDBicWZUZw?oc=5"
       },
       {
+        "title": "[카메라 속 세상] 눈꽃 핀 무등산",
+        "reports": 3,
+        "press": [
+          "경북신문",
+          "브릿지경제",
+          "연합뉴스"
+        ],
+        "outletCount": 3,
+        "articles": [
+          {
+            "title": "[카메라 속 세상] 눈꽃 핀 무등산",
+            "press": "경북신문",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sLXpOOGhoSDc0dlUwR1lGZ1M3ZGZQQ3BRVUZ1Mkk5T0E5R3dJSkRDWnFISEtMb3dHdnVSVFZiVDBhTWdoT3RpanJ0WDV2TmwtLUYwRjVkUkY?oc=5"
+          },
+          {
+            "title": "[포토] 눈꽃 핀 무등산",
+            "press": "브릿지경제",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQVNRV1VmWS1jcUk0OEhWbmFyV1RleWxlbExuT3pLRUdWSTk2RTdfU0syRldYdllYc25rX1RLbXBrNDRRQS1qeGVxMHNXRzk4cEIzaktUNTdqUQ?oc=5"
+          },
+          {
+            "title": "눈꽃 핀 무등산",
+            "press": "연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VMDJfTkIycTE4T0xvUEJLV2lRNDJWbnY4ZEFOUF9TT1dHUmdWSUtiRkxUV0tRa2h6U2RzSy05aXNTaUpydHplS0E3OXlzeEdkMm9TTG91cW1sUkF5OXRiONIBYEFVX3lxTE9VMDJfTkIycTE4T0xvUEJLV2lRNDJWbnY4ZEFOUF9TT1dHUmdWSUtiRkxUV0tRa2h6U2RzSy05aXNTaUpydHplS0E3OXlzeEdkMm9TTG91cW1sUkF5OXRiOA?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sLXpOOGhoSDc0dlUwR1lGZ1M3ZGZQQ3BRVUZ1Mkk5T0E5R3dJSkRDWnFISEtMb3dHdnVSVFZiVDBhTWdoT3RpanJ0WDV2TmwtLUYwRjVkUkY?oc=5"
+      },
+      {
         "title": "제주도·국립공원공단, 가을 단풍철 한라산 불법행위 합동 단속",
         "reports": 3,
         "press": [
@@ -2828,28 +2862,6 @@
           }
         ],
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xMFpRSTFaVEhiTGx0aWNLLWdwY0FwQi1JV0FNbTVRVDJkUk5kQnRJUlJRcmlFSHYydE5tRV9BUmt6MkdyZXpRcVFZb0JkTjJuTTlWYTBqX0x5dG1Xc0hVX3dqTjFEZmxOQjFR?oc=5"
-      },
-      {
-        "title": "금정산 생물 2644종 서식 확인…국립공원 지정 이후 862종 늘어",
-        "reports": 2,
-        "press": [
-          "뉴스1",
-          "어반톡"
-        ],
-        "outletCount": 2,
-        "articles": [
-          {
-            "title": "금정산 생물 2644종 서식 확인…국립공원 지정 이후 862종 늘어",
-            "press": "뉴스1",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eEdQMll6VDg1bThLM1gzNnMtSmNFWks3NHZUcXd2UTZhb19oa3FpZXNSVHlsdFdTSFduTzRJT1I1eW9feTBwdDRIZEhxX0x2U2NWR2h1VjBEanVGbms0?oc=5"
-          },
-          {
-            "title": "금정산 생물 2644종 확인… 국립공원 지정 이후 생태적 가치 새롭게 드러나",
-            "press": "어반톡",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWWi1tY3I5clEtZ0hTY3U5RHhVNEVLZ1ZmbzBndkdPOWRmZmRoMFZzWjVNZm5ETldSWGppRlA2aW1Ld0xRXzhmQV94UVFIZW5JOTlvVnlB?oc=5"
-          }
-        ],
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eEdQMll6VDg1bThLM1gzNnMtSmNFWks3NHZUcXd2UTZhb19oa3FpZXNSVHlsdFdTSFduTzRJT1I1eW9feTBwdDRIZEhxX0x2U2NWR2h1VjBEanVGbms0?oc=5"
       }
     ]
   },
@@ -3184,6 +3196,65 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDZlVFdIY0FDeUNDY2NsTVNfTW9xaGtYdmE3blEzRFZYYjd0MmZRWW93WmZCckFTMm1lS0VyT1l1RERVR3JBaWRnZmlsb1l6dDM1VU84LV9wRTNvekR2dE9vX0Zsa0FUZGI4ZHlzVzRCd2hMcGNFX29YNmpYcE5NQ2E0MkhSVEhtLUZTLVoxSTlJdHlq?oc=5"
       },
       {
+        "title": "This Underrated U.S. National Park Was Just Named the Best Place for Stargazing in 2026—and It’s Free to Visit",
+        "reports": 10,
+        "press": [
+          "Travel + Leisure",
+          "شبكة تواصل الإخبارية",
+          "The South African",
+          "Outside Magazine",
+          "KNSI",
+          "WTIP",
+          "CBS News",
+          "Yahoo",
+          "Outdoors with Bear Grylls"
+        ],
+        "outletCount": 9,
+        "articles": [
+          {
+            "title": "This Underrated U.S. National Park Was Just Named the Best Place for Stargazing in 2026—and It’s Free to Visit",
+            "press": "Travel + Leisure",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFJsSDFvOFUtbFExSms2VFNnUXZUUW5EZk5qdmJ6Y3lfX2ZUNTJWXzA4dUVVT1N5UUZoempMVFh6SHBsZl9zcE0xcXhGcWlmMmtLak9QYjlSb3ROVWtxaUhvYXludW5jUFEyV054blR4OVQzNzJQYmh5R0laZmlBU0NJd3FfbzRwSDBZ?oc=5"
+          },
+          {
+            "title": "This Underrated U.S. National Park Was Just Named the Best Place for Stargazing in 2026—and It’s Free to Visit",
+            "press": "شبكة تواصل الإخبارية",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qekZsUkRXSFFzNjJuR1JMX3N5dnhZZGpJNzlhSjdzUE1NMm9iaWIyRzlDbERMREtsSkpwbHpzZ2pMRkhGc3lMc1NvdWFRZlZxYkZV?oc=5"
+          },
+          {
+            "title": "What’s free to visit in Table Mountain National Park?",
+            "press": "The South African",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjVQb2gwR0JROGpJN1dVY2JHUzlWbG9tQkNkRXlPOTRYd0lvY1o5S1ZXUjlUZDhSZUgyRVZOOXJzaHhzb1hESzVla0hYemE2UEwwZnNOZ1pxaTZpLUlkVEtkZkNsMUlZUzExeUFZOHpmVzlWZ1Q2bHVmbjVzRkxLUmxkS2QxckNGSl9Ga0c2aldCbU5NTjZyOEJjUl9MWWhjaU1qU3FFNmdfWVJaU3pMYjFkQkJwa3ZadjJGZ3g3Zw?oc=5"
+          },
+          {
+            "title": "This Remote National Park Was Named the 2026 Dark Sky Place of the Year",
+            "press": "Outside Magazine",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1pYQ1k4enVZVVFzR3FhU2U1WjQ0ZDdMVHNIVTBWQ1Q5bHlHUkRaeHdqUm1sdmVSWUxzTkRQVno2TGdldGhzdU9FX2xkeTVUWUVLMXQ1WDF3RDA3R05PYnR2OFJaWkk1YTZWeDlxZDFkY05KaVNPcWptbEJlaUpEUnBJaXRlaXpkV2tmSmVmaFB0bE4yUy1Na3cwTXItcEgyUXRZNktqSWhEOFVtRl9SYjM3dWhBYl94?oc=5"
+          },
+          {
+            "title": "Voyageurs National Park Named Dark Sky Place of the Year",
+            "press": "KNSI",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmgzYlJCUkxhM0Q1UVdBVWZ3TXRBajlBYzZBSC1FUXctVkdseG1JdnBTZzhVZlU0WjkwQnlqc2p2S2p6SkpmNGpxTFJydkVYMEFLZzZ0ZlJHYldPWUs4R092QmJXRnFOSmswbXN6d0xYTzB1Sjhac2hNQzhJQTRvd0RTTkczcjVhMzc1N1d2b0dKeTJZ?oc=5"
+          },
+          {
+            "title": "The best South African national parks to visit this summer",
+            "press": "The South African",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXFpbjZlTE1oU2RZQjA2Z214ejgtWWNxc3gyZWQzWEhfNEFSaXE5QTdxdVFURUdSSTBSVzVvN0dwbjlQMzVWbXRreGJQbHRUdGoxRjdEX0FGYnNjaW5TUlNsRHhKNWh0N185R0FSRDdocTFtRmNuMEhGR2NMblhCOTFWMDVPTlFqYVhfeVBwWmlkTWpzbnoxYnZqMVZJSkRubmxZeWxEMmdxNjJOUUQ1UTdVcmlFd1did2FFNWdR?oc=5"
+          },
+          {
+            "title": "Voyageurs National Park named 2026 Dark Sky Place of the Year",
+            "press": "WTIP",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUlozRzhTS2w4dEJoQWEwU25DMU41UEZMbTFHVmlua1RWeWVUQmVXTlAxa1FGQnVzRzVjdkZubm54cjVNZ1lsVmFOQkRhbDF2RmZJVzVPMjZZY3oySExabjJuWGZRb3pQMEh4S0VuZUZBVlNWWjlaZWNJamU1WE5yS2cxYmdrZw?oc=5"
+          },
+          {
+            "title": "Minnesota’s only national park wins Dark Sky Place of the Year",
+            "press": "CBS News",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm5TMG1tSE1sMEw3elItYm1pSjBqeXNyMktRT3pmVEVWdTVyMEt2dzZXWnpyZ2ExWWZUeEw2N013OFhLT3dFQVo5SjZMc1RWYnQxS2lOQWxGWmRJdWQyaDVoQXdMTldXZ01lMkxGTGJLTHRDZW5Zamk3Zm5uN0ZkOU1SbG16cHhkYkNYcVN4U29SZ3ZRZmtLOE9ESklpc0NrbGI2bg?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFJsSDFvOFUtbFExSms2VFNnUXZUUW5EZk5qdmJ6Y3lfX2ZUNTJWXzA4dUVVT1N5UUZoempMVFh6SHBsZl9zcE0xcXhGcWlmMmtLak9QYjlSb3ROVWtxaUhvYXludW5jUFEyV054blR4OVQzNzJQYmh5R0laZmlBU0NJd3FfbzRwSDBZ?oc=5"
+      },
+      {
         "title": "Chiricahua National Park Unsplash+",
         "reports": 9,
         "press": [
@@ -3357,64 +3428,6 @@
           }
         ],
         "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeWowM2FDZy05WnR5OWRlUmFvS3MwTmlIbVlpNG5Mal9QX3hxVmVuNmZzQUV0VEx5LW9nWVk1WUh0d1lFZVBDTkcxY3hYOGJJWndYemJfckFnczBkOWV5ZzB6dGZWYmtDalpNa0Z0eFlldi1EMkI3R21waEhtSDJ3Z0FiaFBnMmtsSFp0UEhTdkpBYXZmeDVBYVkxS0cwSGdzcmFQWFJmdUtEd3NyTS1DQ3JRek1yZkVBd3RaS290UHZ2UWd2Z0YxRzdOSTRJSlY0TExWcEx4MFVRRl8waTFLYm9ydUZpMFkyX3lQZXE0djh0SVVVcVlObTFta0VtT29mQkxfdUZhQQ?oc=5"
-      },
-      {
-        "title": "This Underrated U.S. National Park Was Just Named the Best Place for Stargazing in 2026—and It’s Free to Visit",
-        "reports": 9,
-        "press": [
-          "Travel + Leisure",
-          "شبكة تواصل الإخبارية",
-          "The South African",
-          "Outside Magazine",
-          "KNSI",
-          "WTIP",
-          "CBS News",
-          "Yahoo"
-        ],
-        "outletCount": 8,
-        "articles": [
-          {
-            "title": "This Underrated U.S. National Park Was Just Named the Best Place for Stargazing in 2026—and It’s Free to Visit",
-            "press": "Travel + Leisure",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFJsSDFvOFUtbFExSms2VFNnUXZUUW5EZk5qdmJ6Y3lfX2ZUNTJWXzA4dUVVT1N5UUZoempMVFh6SHBsZl9zcE0xcXhGcWlmMmtLak9QYjlSb3ROVWtxaUhvYXludW5jUFEyV054blR4OVQzNzJQYmh5R0laZmlBU0NJd3FfbzRwSDBZ?oc=5"
-          },
-          {
-            "title": "This Underrated U.S. National Park Was Just Named the Best Place for Stargazing in 2026—and It’s Free to Visit",
-            "press": "شبكة تواصل الإخبارية",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qekZsUkRXSFFzNjJuR1JMX3N5dnhZZGpJNzlhSjdzUE1NMm9iaWIyRzlDbERMREtsSkpwbHpzZ2pMRkhGc3lMc1NvdWFRZlZxYkZV?oc=5"
-          },
-          {
-            "title": "What’s free to visit in Table Mountain National Park?",
-            "press": "The South African",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjVQb2gwR0JROGpJN1dVY2JHUzlWbG9tQkNkRXlPOTRYd0lvY1o5S1ZXUjlUZDhSZUgyRVZOOXJzaHhzb1hESzVla0hYemE2UEwwZnNOZ1pxaTZpLUlkVEtkZkNsMUlZUzExeUFZOHpmVzlWZ1Q2bHVmbjVzRkxLUmxkS2QxckNGSl9Ga0c2aldCbU5NTjZyOEJjUl9MWWhjaU1qU3FFNmdfWVJaU3pMYjFkQkJwa3ZadjJGZ3g3Zw?oc=5"
-          },
-          {
-            "title": "This Remote National Park Was Named the 2026 Dark Sky Place of the Year",
-            "press": "Outside Magazine",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1pYQ1k4enVZVVFzR3FhU2U1WjQ0ZDdMVHNIVTBWQ1Q5bHlHUkRaeHdqUm1sdmVSWUxzTkRQVno2TGdldGhzdU9FX2xkeTVUWUVLMXQ1WDF3RDA3R05PYnR2OFJaWkk1YTZWeDlxZDFkY05KaVNPcWptbEJlaUpEUnBJaXRlaXpkV2tmSmVmaFB0bE4yUy1Na3cwTXItcEgyUXRZNktqSWhEOFVtRl9SYjM3dWhBYl94?oc=5"
-          },
-          {
-            "title": "Voyageurs National Park Named Dark Sky Place of the Year",
-            "press": "KNSI",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmgzYlJCUkxhM0Q1UVdBVWZ3TXRBajlBYzZBSC1FUXctVkdseG1JdnBTZzhVZlU0WjkwQnlqc2p2S2p6SkpmNGpxTFJydkVYMEFLZzZ0ZlJHYldPWUs4R092QmJXRnFOSmswbXN6d0xYTzB1Sjhac2hNQzhJQTRvd0RTTkczcjVhMzc1N1d2b0dKeTJZ?oc=5"
-          },
-          {
-            "title": "The best South African national parks to visit this summer",
-            "press": "The South African",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXFpbjZlTE1oU2RZQjA2Z214ejgtWWNxc3gyZWQzWEhfNEFSaXE5QTdxdVFURUdSSTBSVzVvN0dwbjlQMzVWbXRreGJQbHRUdGoxRjdEX0FGYnNjaW5TUlNsRHhKNWh0N185R0FSRDdocTFtRmNuMEhGR2NMblhCOTFWMDVPTlFqYVhfeVBwWmlkTWpzbnoxYnZqMVZJSkRubmxZeWxEMmdxNjJOUUQ1UTdVcmlFd1did2FFNWdR?oc=5"
-          },
-          {
-            "title": "Voyageurs National Park named 2026 Dark Sky Place of the Year",
-            "press": "WTIP",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUlozRzhTS2w4dEJoQWEwU25DMU41UEZMbTFHVmlua1RWeWVUQmVXTlAxa1FGQnVzRzVjdkZubm54cjVNZ1lsVmFOQkRhbDF2RmZJVzVPMjZZY3oySExabjJuWGZRb3pQMEh4S0VuZUZBVlNWWjlaZWNJamU1WE5yS2cxYmdrZw?oc=5"
-          },
-          {
-            "title": "Minnesota’s only national park wins Dark Sky Place of the Year",
-            "press": "CBS News",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm5TMG1tSE1sMEw3elItYm1pSjBqeXNyMktRT3pmVEVWdTVyMEt2dzZXWnpyZ2ExWWZUeEw2N013OFhLT3dFQVo5SjZMc1RWYnQxS2lOQWxGWmRJdWQyaDVoQXdMTldXZ01lMkxGTGJLTHRDZW5Zamk3Zm5uN0ZkOU1SbG16cHhkYkNYcVN4U29SZ3ZRZmtLOE9ESklpc0NrbGI2bg?oc=5"
-          }
-        ],
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFJsSDFvOFUtbFExSms2VFNnUXZUUW5EZk5qdmJ6Y3lfX2ZUNTJWXzA4dUVVT1N5UUZoempMVFh6SHBsZl9zcE0xcXhGcWlmMmtLak9QYjlSb3ROVWtxaUhvYXludW5jUFEyV054blR4OVQzNzJQYmh5R0laZmlBU0NJd3FfbzRwSDBZ?oc=5"
       },
       {
         "title": "Jon Ossoff Backs Push To Create Georgia’s First National Park",
@@ -4359,7 +4372,7 @@
       },
       {
         "title": "NPS launches Canyonlands National Park sheep study on 4 November - ad-hoc-news.de",
-        "reports": 42,
+        "reports": 44,
         "press": [
           "ad-hoc-news.de",
           "CBS News"
