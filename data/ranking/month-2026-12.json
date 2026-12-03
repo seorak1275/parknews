@@ -1,9 +1,9 @@
 {
   "month": "2026-12",
-  "days": 1,
+  "days": 2,
   "from": "2026-12-01",
-  "to": "2026-12-01",
-  "generatedAt": "2026-12-02T08:56:12.633Z",
+  "to": "2026-12-02",
+  "generatedAt": "2026-12-03T11:27:56.689Z",
   "kr": {
     "rows": [
       {
@@ -51,6 +51,52 @@
           }
         ],
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92X2JrRjRKbEttMDBNdENoVTVSYnd5VzQ0d2dXc0JGQzZURFdVdWhiQV80cmRWZVMweExjckxyRmhBcWhRZkpzaWdlUjdVTTJpNWVKX2FQV1JlZ0lr?oc=5"
+      },
+      {
+        "title": "사천시-국립공원공단, 해양신사업 추진 업무협약 체결",
+        "reports": 6,
+        "press": [
+          "국제뉴스",
+          "세계환경신문",
+          "경남도민일보",
+          "환경과조경",
+          "브레이크뉴스",
+          "뉴스경남"
+        ],
+        "outletCount": 6,
+        "articles": [
+          {
+            "title": "사천시-국립공원공단, 해양신사업 추진 업무협약 체결",
+            "press": "국제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2NHlOMk1iX1NYM2ZoMklmdUFuajRrb0dGX1BJakh6WkNiLUhGUERDSmEtMGtjRENmbnZHeUQ4dklkSFRrY3hpTnlMSlBXNjkzckVTMm02ejRRLVYyTEtKYUJYaDdFVlQ2XzlpR0V3?oc=5"
+          },
+          {
+            "title": "사천시, 국립공원공단과 해양신사업 추진을 위한 업무협약 체결",
+            "press": "세계환경신문",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9raXdfNjNsNE5CNS14WlVZTjk2azR0OTNYM2ZydG5RWV9nSUpvSGlKaUdGY1FmcVZkZ3BUc3dMWVBRSUVtOXpJS3NHZGRlNHF5NjI3OXVpQVp5Zi1nS3U0?oc=5"
+          },
+          {
+            "title": "사천시-국립공원공단, 섬 잇는 탐방로·해양생태체험장 추진",
+            "press": "경남도민일보",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4b3FWc3huXzZCNHNCYndHc3hna19DWldmSVlHM3ZCSEY1V2NIcUJHdHN5cTV6YjMwNS10SThRU1d5TFlKZ3lPNm1mV21kWEtKYWFiNElrMG5ZMmJhcklNby1zYnpZTy0tNEE?oc=5"
+          },
+          {
+            "title": "사천시-국립공원공단, 600억 규모 해양신사업 추진 맞손",
+            "press": "환경과조경",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qLUdyNlB1Y3VBZzdpb1hhb21yLXJfc25fbDVfM0RhYXpBeU1LWm9uM1hFT3ROOXUtMVJtM0xmSXNiZFdnMVg0MmZoQnNSejBkakhlYkg0YlN2ZjFOMUE?oc=5"
+          },
+          {
+            "title": "사천시, 600억원 규모 해양신사업 추진…국립공원공단과 협력",
+            "press": "브레이크뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jZEJIbTEwa0JvUWhGSnFRd1c3YldNbWJtYnRrVjNjNUhycW94Q3N3dE0teUYwb0dpOUdCa0E4R3hxZw?oc=5"
+          },
+          {
+            "title": "사천시, 국립공원공단과 해양신사업 업무협약 체결…‘해양관광 활성화’ 박차",
+            "press": "뉴스경남",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nWVJDVTd4NUZDMG9YRVJvZ2hmQnQ1cElpMmFQdnNwMlM0REQwQ292SEYtb3pUazFmSTNCMFR0cjZuYldlc3phZWkzU2RhZEZsVXhKWlMyRV9LMzhSM3otQnZzODZ1blhs?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2NHlOMk1iX1NYM2ZoMklmdUFuajRrb0dGX1BJakh6WkNiLUhGUERDSmEtMGtjRENmbnZHeUQ4dklkSFRrY3hpTnlMSlBXNjkzckVTMm02ejRRLVYyTEtKYUJYaDdFVlQ2XzlpR0V3?oc=5"
       },
       {
         "title": "덕유산국립공원, 지역주민과 함께 산불 없는 가을 만들기",
@@ -255,6 +301,54 @@
           }
         ],
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GVkZ3Mm9aTW1mWHRTQnBSdS1JbFZCVHFYWmRpajdmM2hNZk1nU212ZEhLVUJoSHpqR2R5NzlUZWxlUC12cFNkVDNRQkZwRXc?oc=5"
+      },
+      {
+        "title": "유타관광청, 동계 시즌 자이언 국립공원 동부 ‘이스트 자이언’ 주요 탐방 코스 및 이용 수칙 안내",
+        "reports": 1,
+        "press": [
+          "디스커버리뉴스(DISCOVERYNEWS)"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "유타관광청, 동계 시즌 자이언 국립공원 동부 ‘이스트 자이언’ 주요 탐방 코스 및 이용 수칙 안내",
+            "press": "디스커버리뉴스(DISCOVERYNEWS)",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QSk83cGhTZ2VnWndfcFVsbG5yNFpVOWt0SVhqcFBMMnBJT212SlNRM05wOFNfSzhqLTFvN2kyMEdzcGNtdmhnMlF6YVZza0JIQzZjMFhMUTFESlpHaVZmNm9sYlcycG83UzhGX2g1a3Y5UQ?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QSk83cGhTZ2VnWndfcFVsbG5yNFpVOWt0SVhqcFBMMnBJT212SlNRM05wOFNfSzhqLTFvN2kyMEdzcGNtdmhnMlF6YVZza0JIQzZjMFhMUTFESlpHaVZmNm9sYlcycG83UzhGX2g1a3Y5UQ?oc=5"
+      },
+      {
+        "title": "'사천 섬 잇고 생태관광 거점 키운다'···사천시·국립공원공단 맞손",
+        "reports": 1,
+        "press": [
+          "뉴스사천"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "'사천 섬 잇고 생태관광 거점 키운다'···사천시·국립공원공단 맞손",
+            "press": "뉴스사천",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKbi1KSHo0OVcwT054MFhIM1dSc0NiTm1FNm1uV1Jud3pzNGVoaGFqSUFVd2xJaC1FSmZGZThDVThRR19aU1Z0QlVDOE1PUW9UMEx5Rlg1bU1QTURUUmpoS0lWY1VkZlFRUlE?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKbi1KSHo0OVcwT054MFhIM1dSc0NiTm1FNm1uV1Jud3pzNGVoaGFqSUFVd2xJaC1FSmZGZThDVThRR19aU1Z0QlVDOE1PUW9UMEx5Rlg1bU1QTURUUmpoS0lWY1VkZlFRUlE?oc=5"
+      },
+      {
+        "title": "국립공원 생태탐방원, 내년 1~2월 지정 객실 20% 할인",
+        "reports": 1,
+        "press": [
+          "비건뉴스"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "국립공원 생태탐방원, 내년 1~2월 지정 객실 20% 할인",
+            "press": "비건뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zZVlNWFhLRmVVMHVFSFoxY2FxamtrNkd6VE44WGVOY2tjajN5TkQzTmRzRmJlTS1qRUs3cFY0ZVZxdXloZEhvYUc2Y2lXTE4xTk0yTWtSdEJfc0RjcHloY0dHM2VKdw?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zZVlNWFhLRmVVMHVFSFoxY2FxamtrNkd6VE44WGVOY2tjajN5TkQzTmRzRmJlTS1qRUs3cFY0ZVZxdXloZEhvYUc2Y2lXTE4xTk0yTWtSdEJfc0RjcHloY0dHM2VKdw?oc=5"
       }
     ]
   },
@@ -315,6 +409,104 @@
           }
         ],
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkF0R2tYNGJFTVd0a1hsanVpSmtESnd0U3B3bVBXTW1CU3ItNlNla2NQcFlEeWphSzVXQ2V3MGFtb21NdmplWmhrUFJ6aEgwSTJsX0pjOWloekhwcUZqZDFZLUpKUVBsVXNmUHY1R1B1TEQ3SHFOMmVPQzFjWnpXeXVwMVhLX3ZuNC1zVg?oc=5"
+      },
+      {
+        "title": "University of Arkansas trustees pass resolution for National Park College merger - Northwest Arkansas Democrat-Gazette",
+        "reports": 3,
+        "press": [
+          "Northwest Arkansas Democrat-Gazette",
+          "The Arkansas Democrat-Gazette",
+          "Hot Springs Sentinel Record"
+        ],
+        "outletCount": 3,
+        "articles": [
+          {
+            "title": "University of Arkansas trustees pass resolution for National Park College merger - Northwest Arkansas Democrat-Gazette",
+            "press": "Northwest Arkansas Democrat-Gazette",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG1fbnROcE1nRnJNOGF2MmRyVC1oNVRQVUJ6UWIwN0lyYTJMcG1UaHBxdU9Xc00xZF9fNV9BYmRHUW92ekZrRVBqNndnWDhNcFQ5RWRuZ0tjVUNqWnRUcnc1UjJUOEtUcHI2cTRUZXBJM2xNWXJ3bFhsRFR1cTJTTkg2U2Q4ZW1md3BTXzBGM1hINXZ1Ymc?oc=5"
+          },
+          {
+            "title": "University of Arkansas System trustees unanimously approve National Park College merger plan - The Arkansas Democrat-Gazette",
+            "press": "The Arkansas Democrat-Gazette",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekZhYVM0b3B0aXg5SzgyWU1jUl9abUZ4Nk1CMl9INFY3TDZ4TUxCZ1d1VWVpcHNNSzRiYkJtRVVFeHJBQkEtUXhPVFJGWTlBM2Z4c2Nlem8zMHJJTzhYX1JfYmxnVDFIdnU2dkswSWxzZjNYeFdGMk1sbU9tZWhXdklqWjQ3U21KRmlnR3dpeGI?oc=5"
+          },
+          {
+            "title": "University of Arkansas System trustees unanimously approve National Park College merger plan",
+            "press": "Hot Springs Sentinel Record",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdDhwcmY2M0c5NVNNc3dGOU1saDVwbTI4LWRBZkE5ZWRKZlFtOU91UzNXMTczTGNYbnhyUUIwc0V1Q200aVhDMW9JcGI2aGtqbF81djhibUROVGtBUU4zQjVFekFnLWE4MzdFQWpBa284dW50RWs4d3gtaDd4TFpDLW1lQ2Q?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG1fbnROcE1nRnJNOGF2MmRyVC1oNVRQVUJ6UWIwN0lyYTJMcG1UaHBxdU9Xc00xZF9fNV9BYmRHUW92ekZrRVBqNndnWDhNcFQ5RWRuZ0tjVUNqWnRUcnc1UjJUOEtUcHI2cTRUZXBJM2xNWXJ3bFhsRFR1cTJTTkg2U2Q4ZW1md3BTXzBGM1hINXZ1Ymc?oc=5"
+      },
+      {
+        "title": "National Park Service expands fencing and public access restrictions around White House complex",
+        "reports": 3,
+        "press": [
+          "FOX 5 DC",
+          "AOL.com"
+        ],
+        "outletCount": 2,
+        "articles": [
+          {
+            "title": "National Park Service expands fencing and public access restrictions around White House complex",
+            "press": "FOX 5 DC",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWFVekdOUFc2dFhfcll6TUNBZmwxNDRnUHVxeDB2NktseVltR05UWHQtbGxQbW5IajRXbGsteWo3SVJ0NGVueERDZTdZbWgyaWV3TVVva2ZtMU8zU2ZKS29EbHZXWHhqN0lmY3dBVHoxLTJkek5XbzkxMU91cFdObzlvMDZSQUIwTVVucFZRRmdVclV4akNONmw1azdIaE5tY3N3OERtQ0xrbno2RVBfR0VDTUVqWldDZXpR?oc=5"
+          },
+          {
+            "title": "National Park Service expands fencing around White House",
+            "press": "FOX 5 DC",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTc0VtanJ2VlYxUHdwY2lJYXpEWEFNM2Z4MVFkZ0hyZFRodEs0THZhN3VlSS1yN2ZVODQ5cVVWQXZ6eEpxZGIwdTdiM0lCOGUtS1pCQVNoRENMQUZTeVHSAWNBVV95cUxOM0MyRjZtdTNJTE1DbnQ3N0dUNHN0TnBoTEFfWXM1Z2dDaDJwaUktNFAxbkxIODBieEhKS1NfUi1jb2dpejEtTGREd0xrZVJEY3lVajZvRGtFV3ZtTWJBd1doc2c?oc=5"
+          },
+          {
+            "title": "National Park Service expands fencing and public access restrictions around White House complex",
+            "press": "AOL.com",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFc4SnhVSDJUNHJxMmFfNm1VZHFxeF92TjZEbFRnY2pHbmlSQjljRHFVMGcweGZNclFWbHZrb1RWVkNlNkx5T3BWYlIzbS1vMXBVUGxRc0kzSXJDOTBHdXhXdmRqNjZPQVZXUjNRN0pVV2Vpb0pEcEpqc1JidzZndlBVbzJJWTQ?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWFVekdOUFc2dFhfcll6TUNBZmwxNDRnUHVxeDB2NktseVltR05UWHQtbGxQbW5IajRXbGsteWo3SVJ0NGVueERDZTdZbWgyaWV3TVVva2ZtMU8zU2ZKS29EbHZXWHhqN0lmY3dBVHoxLTJkek5XbzkxMU91cFdObzlvMDZSQUIwTVVucFZRRmdVclV4akNONmw1azdIaE5tY3N3OERtQ0xrbno2RVBfR0VDTUVqWldDZXpR?oc=5"
+      },
+      {
+        "title": "Death Valley National Park issues shelter-in-place alert during storm",
+        "reports": 2,
+        "press": [
+          "Yahoo",
+          "USA Today"
+        ],
+        "outletCount": 2,
+        "articles": [
+          {
+            "title": "Death Valley National Park issues shelter-in-place alert during storm",
+            "press": "Yahoo",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTV2LTFTYzdldUFNMk5BZmZ3MEstSGlSaHRPNy01cTFjekJPZy02R2ptTjhJYmxUTEgwdlh3VGdqU0loVU42MmdkZmVRODlIZ2Q1Yk9VSEJ3anJnbG14V2ZlS2w2SmRtckFhVk5JT2RiSHRNSThnTmUwS2ZwSWZneFVHeVI3N0tJVy1KdlNZeHQ2WVJlRS1VRzU4bm44Zw?oc=5"
+          },
+          {
+            "title": "Death Valley National Park issues shelter-in-place alert during storm",
+            "press": "USA Today",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY1lxWWV3OVN6SWQ0SGp1QnZybVJ1TkhKNXowUjhSQ296SThYZ3hWa0FmQjFhQ2M4WWNQM3dXRU14N0JyQ2RMX1N3OFR5dld2QzRTY09VUHl3b21Jamp0QnhBN00wbXp4ck8ySVJMTkU5a0kxeDdDOW8yaV9HRnB4d1otV0psUF9QYW1nV3NkcXF2OHlxM3NqUzZGS0lpUGtqcVdacWtDU3BES1ktcVZGdnYxOE1tclNuWGx5dQ?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTV2LTFTYzdldUFNMk5BZmZ3MEstSGlSaHRPNy01cTFjekJPZy02R2ptTjhJYmxUTEgwdlh3VGdqU0loVU42MmdkZmVRODlIZ2Q1Yk9VSEJ3anJnbG14V2ZlS2w2SmRtckFhVk5JT2RiSHRNSThnTmUwS2ZwSWZneFVHeVI3N0tJVy1KdlNZeHQ2WVJlRS1VRzU4bm44Zw?oc=5"
+      },
+      {
+        "title": "New Tech4Nature guide on legal and ethical good practices for monitoring in protected areas - International Union for Conservation of Nature | IUCN",
+        "reports": 2,
+        "press": [
+          "International Union for Conservation of Nature | IUCN"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "New Tech4Nature guide on legal and ethical good practices for monitoring in protected areas - International Union for Conservation of Nature | IUCN",
+            "press": "International Union for Conservation of Nature | IUCN",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXc5Z0dHUUx0UVY0WmViSXlpRi1ralh3RW14SGFXVXoxa2pwRkdRaHZIQ2hoQkliUXBTeWE1OWV0bEFhZEhvbDVWTHBESlRyTnlaczU4MHU0cEtUM01IdHhuRnlwaWlOS2YtRWFzZUUtU254ZmNYbHZCM2Y4WDBBNFpUa2lCMkU1Qk9MNkVaaGcyckc1Z0tLTVFyV2d5MFh0TjZHQ1lnVnVpNnowVGhhQw?oc=5"
+          },
+          {
+            "title": "INTEGRA advances the identification and review of Key Biodiversity Areas in the Canary Islands - International Union for Conservation of Nature | IUCN",
+            "press": "International Union for Conservation of Nature | IUCN",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmJPX2lIYzQ3SzZuc3BHcTlFWTVjOTNTNFh5VDV0X2xnZkdNUExWdW1yMHd2ODl3SEc4RDFTZ3VINmVyVkhYVUVUSzQwV1RSak82MHlVbHczYmJ2RmpFNDdoOFJkX3hDMzcwT0FTSWxXWjNiVXNuMGlWWExsRnZnMjFpZUNsdmZWcWpvZWJGUUhQTG10NFdXd0pVczhsYWZFS29kdDFzcXJzRVROSHc?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXc5Z0dHUUx0UVY0WmViSXlpRi1ralh3RW14SGFXVXoxa2pwRkdRaHZIQ2hoQkliUXBTeWE1OWV0bEFhZEhvbDVWTHBESlRyTnlaczU4MHU0cEtUM01IdHhuRnlwaWlOS2YtRWFzZUUtU254ZmNYbHZCM2Y4WDBBNFpUa2lCMkU1Qk9MNkVaaGcyckc1Z0tLTVFyV2d5MFh0TjZHQ1lnVnVpNnowVGhhQw?oc=5"
       },
       {
         "title": "National Park Service Contradicts Trump Over ‘Garden of Heroes’",
@@ -685,20 +877,276 @@
         "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPaWU2U3NJOURjbE1PN0ZZNEdzajlGUGc0RHhPbGxFRHQxTEZELVpPTmNJRzZHXzhCNFZhRi04VER4S0FoMVptTlQxYTl3VkJsUFl0eHdlZ2Q2bHhudjExQnFjR2c2QXBsd1JlaThhd1ZpZ2FlRmpnc1F3cUoxV2JfdFVSZ2F4S1pSVnpqdGg0T2xjczNmWUhaXzFMc2FndG1RMnpBc3JWQVhEX0s4RnVBeUhkcFN1eEd5SzRDbHNHcld4R1pEUnFldnI4ZGlCTnNGRDUyTW9BemFNTG9tR3JyNkdfQzE5MV9MRmg5ZWJjb2gwS2RsU0ZJSnhXRV9GX202M1VfMUs3Z2dHV0tkMWNkVW52LUUyRWxPMF9sNXcwUU84VDBRVEo4aUxpaU9BMEhyWWVISGFtcWJJSGZrVHFmeng1U3pXSW9ISHdnM0VQeG5sS2FlR1N2Mk9ObDhxUkEybktScTllTWN2REhROFVycTFOV0NCY0pXMGZxYk5IOA?oc=5"
       },
       {
-        "title": "New Tech4Nature guide on legal and ethical good practices for monitoring in protected areas - International Union for Conservation of Nature | IUCN",
+        "title": "Cuyahoga Valley National Park trailhead reopens after search ends",
         "reports": 1,
         "press": [
-          "International Union for Conservation of Nature | IUCN"
+          "Cleveland 19 News"
         ],
         "outletCount": 1,
         "articles": [
           {
-            "title": "New Tech4Nature guide on legal and ethical good practices for monitoring in protected areas - International Union for Conservation of Nature | IUCN",
-            "press": "International Union for Conservation of Nature | IUCN",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXc5Z0dHUUx0UVY0WmViSXlpRi1ralh3RW14SGFXVXoxa2pwRkdRaHZIQ2hoQkliUXBTeWE1OWV0bEFhZEhvbDVWTHBESlRyTnlaczU4MHU0cEtUM01IdHhuRnlwaWlOS2YtRWFzZUUtU254ZmNYbHZCM2Y4WDBBNFpUa2lCMkU1Qk9MNkVaaGcyckc1Z0tLTVFyV2d5MFh0TjZHQ1lnVnVpNnowVGhhQw?oc=5"
+            "title": "Cuyahoga Valley National Park trailhead reopens after search ends",
+            "press": "Cleveland 19 News",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUV2VEg4VENYeEVadE5qWnhwU2Mxd2pzdm9HcU1xd2JLdlcyenJEOGF0SFdaUnhPN2xuZzFVYW1YdEVBdmhnTm1zaW5CR1hOOVk4bzlBVDkxV3pKdDFwekNrSGhMT2s3R0hxRUt3Q0tYM3VaVm1fTk9NSzB2dGM0OHhrUEhLUzktaG9ONlNaczk2RlVNU0xVMXkxLURTbEU1czQzOVQzY3ppMjVCMTRfdU5n?oc=5"
           }
         ],
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXc5Z0dHUUx0UVY0WmViSXlpRi1ralh3RW14SGFXVXoxa2pwRkdRaHZIQ2hoQkliUXBTeWE1OWV0bEFhZEhvbDVWTHBESlRyTnlaczU4MHU0cEtUM01IdHhuRnlwaWlOS2YtRWFzZUUtU254ZmNYbHZCM2Y4WDBBNFpUa2lCMkU1Qk9MNkVaaGcyckc1Z0tLTVFyV2d5MFh0TjZHQ1lnVnVpNnowVGhhQw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUV2VEg4VENYeEVadE5qWnhwU2Mxd2pzdm9HcU1xd2JLdlcyenJEOGF0SFdaUnhPN2xuZzFVYW1YdEVBdmhnTm1zaW5CR1hOOVk4bzlBVDkxV3pKdDFwekNrSGhMT2s3R0hxRUt3Q0tYM3VaVm1fTk9NSzB2dGM0OHhrUEhLUzktaG9ONlNaczk2RlVNU0xVMXkxLURTbEU1czQzOVQzY3ppMjVCMTRfdU5n?oc=5"
+      },
+      {
+        "title": "Grand Canyon National Park shifts to winter operations — here's what visitors need to know",
+        "reports": 1,
+        "press": [
+          "FOX Weather"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Grand Canyon National Park shifts to winter operations — here's what visitors need to know",
+            "press": "FOX Weather",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2FTbVRQX09qamtXeTkyQzBRWG1ad2hxVURBSVU3ekxGVW5yLXhJeV9kY2VnSXFLeUFDMEZXV0NhaEFnUlUxdWFuY1d5NkhWcVF1cVp4NC13Zjlyal9uTWdzUkhJZnFNS3M0VzJqeEo5dXFlV2RXbTVNLWZKOGlDaV9YTXFqZ3VfVjhuakQxSlJVUUNnX2pF0gGcAUFVX3lxTE40RUhrQldwN0JCNkMxYkpmWmp6T2RqQUhzdnd3YXRPYW9JYUNpNFQyNV9RVTJPcERxczRNV1BURml4SUYtZUVseVVsekptenE4bnpxNm0zXy02b2J0N2s2c0JfT2FrbDYzZFhnQjZ2TUZLekxHLVZnT3hQclA2YndocnZtRkhmaXUyMEtlanJjaVRUVm1ZVWdDREFMUg?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2FTbVRQX09qamtXeTkyQzBRWG1ad2hxVURBSVU3ekxGVW5yLXhJeV9kY2VnSXFLeUFDMEZXV0NhaEFnUlUxdWFuY1d5NkhWcVF1cVp4NC13Zjlyal9uTWdzUkhJZnFNS3M0VzJqeEo5dXFlV2RXbTVNLWZKOGlDaV9YTXFqZ3VfVjhuakQxSlJVUUNnX2pF0gGcAUFVX3lxTE40RUhrQldwN0JCNkMxYkpmWmp6T2RqQUhzdnd3YXRPYW9JYUNpNFQyNV9RVTJPcERxczRNV1BURml4SUYtZUVseVVsekptenE4bnpxNm0zXy02b2J0N2s2c0JfT2FrbDYzZFhnQjZ2TUZLekxHLVZnT3hQclA2YndocnZtRkhmaXUyMEtlanJjaVRUVm1ZVWdDREFMUg?oc=5"
+      },
+      {
+        "title": "Visitors trapped in record flooding inside Death Valley National Park",
+        "reports": 1,
+        "press": [
+          "SFGATE"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Visitors trapped in record flooding inside Death Valley National Park",
+            "press": "SFGATE",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpCQXh1UzVXMkM4bHBwRTJET25DcWw2aGF6OENZbllybXViZTN5bV9XYTBZZkc5MjZYcTNNSUtIVWQ3VVIyaDZTZjJiMzMtVmxNc1hmYUk1c0JNS1llTUNUZEY0alFHYjRyT0ZGUG5qaUJJV2pkSy1hMUlxRjlhRUtGSnVuanJuUmllSGVoYWtndWZxVHZuTzFn?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpCQXh1UzVXMkM4bHBwRTJET25DcWw2aGF6OENZbllybXViZTN5bV9XYTBZZkc5MjZYcTNNSUtIVWQ3VVIyaDZTZjJiMzMtVmxNc1hmYUk1c0JNS1llTUNUZEY0alFHYjRyT0ZGUG5qaUJJV2pkSy1hMUlxRjlhRUtGSnVuanJuUmllSGVoYWtndWZxVHZuTzFn?oc=5"
+      },
+      {
+        "title": "New Kīlauea Visitor Center Opens at Hawaiʻi Volcanoes National Park",
+        "reports": 1,
+        "press": [
+          "Big Island Video News"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "New Kīlauea Visitor Center Opens at Hawaiʻi Volcanoes National Park",
+            "press": "Big Island Video News",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQllNZ1Q0WjYwR3lvSkp3c2tZYnBQSGpMZ1hRSm9TSDFSNnEyRWFPOXdhSWNJLUtWdWxMQlpWZmRwcmFkU1Bac3NKYTNnZE1ndEJYUk52OVFIZk92MVh2UDc2T29BQUtUc2Nic2dyZnJiR1VDemhTMnNlQU12a1pvOUVxX3d6MmlMa0pxMEdhWW5tOURldkJLRjFSUGc1a210dlVQSDBBbTUzdW9SbV9tM3ZaVkliZGFyelMw?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQllNZ1Q0WjYwR3lvSkp3c2tZYnBQSGpMZ1hRSm9TSDFSNnEyRWFPOXdhSWNJLUtWdWxMQlpWZmRwcmFkU1Bac3NKYTNnZE1ndEJYUk52OVFIZk92MVh2UDc2T29BQUtUc2Nic2dyZnJiR1VDemhTMnNlQU12a1pvOUVxX3d6MmlMa0pxMEdhWW5tOURldkJLRjFSUGc1a210dlVQSDBBbTUzdW9SbV9tM3ZaVkliZGFyelMw?oc=5"
+      },
+      {
+        "title": "Joshua Tree National Park Closes Cholla Cactus Garden Until Late April While Two Popular Trails Undergo Repairs",
+        "reports": 1,
+        "press": [
+          "Nature World News"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Joshua Tree National Park Closes Cholla Cactus Garden Until Late April While Two Popular Trails Undergo Repairs",
+            "press": "Nature World News",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZkZYVnZyc1BySEFSa09YQnNoUTJ3eUlWM1ZreHJVSkRkTy1DM1dtVDZmMGswb0tuMFhpal9kZVJfaW5JeFJfcnNBZEFDM0ctQXhEQzlHTVpEaTROUUFEM3FubTYwRWZ1QmNzWmF4YkFhWDNYRU1fcndpWmg3cjh2M3Bva1ZOTUE1bU4zN2NSenkwVnVlSm8zVXpVZ2hNM0NQRDl3cHgwRlFvV3VkNE12ZFZkVGhzNzhFZ0g4OGlhZVhVSURnVFoyOEJOUmc0MEtDdmI2aHAzQWRyMGZCakZXY1E3Q0RDZVpPNjBv?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZkZYVnZyc1BySEFSa09YQnNoUTJ3eUlWM1ZreHJVSkRkTy1DM1dtVDZmMGswb0tuMFhpal9kZVJfaW5JeFJfcnNBZEFDM0ctQXhEQzlHTVpEaTROUUFEM3FubTYwRWZ1QmNzWmF4YkFhWDNYRU1fcndpWmg3cjh2M3Bva1ZOTUE1bU4zN2NSenkwVnVlSm8zVXpVZ2hNM0NQRDl3cHgwRlFvV3VkNE12ZFZkVGhzNzhFZ0g4OGlhZVhVSURnVFoyOEJOUmc0MEtDdmI2aHAzQWRyMGZCakZXY1E3Q0RDZVpPNjBv?oc=5"
+      },
+      {
+        "title": "Rocky Mountain National Park seeks artists, scholars - Estes Park Trail-Gazette",
+        "reports": 1,
+        "press": [
+          "Estes Park Trail-Gazette"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Rocky Mountain National Park seeks artists, scholars - Estes Park Trail-Gazette",
+            "press": "Estes Park Trail-Gazette",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWRkOF9jNjRIUmQ2cHdtdkhjNWM5LXhqTVA2aVZWUXc3WG9tYVpSRTUyNnA1NGZlZTFfcmhRSmpkMnlBX1ZucjRmOVRnZVRyOV9QQWpvVmFiaGtGVHpmWGJpRGpqZEpxWW1mUGJGOVdhdjNGeVZRbGZFOC14b004b3pBU1hCQlhp?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWRkOF9jNjRIUmQ2cHdtdkhjNWM5LXhqTVA2aVZWUXc3WG9tYVpSRTUyNnA1NGZlZTFfcmhRSmpkMnlBX1ZucjRmOVRnZVRyOV9QQWpvVmFiaGtGVHpmWGJpRGpqZEpxWW1mUGJGOVdhdjNGeVZRbGZFOC14b004b3pBU1hCQlhp?oc=5"
+      },
+      {
+        "title": "Tour guide company suing federal government over nonresident visitor fee at national parks",
+        "reports": 1,
+        "press": [
+          "Maine Public"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Tour guide company suing federal government over nonresident visitor fee at national parks",
+            "press": "Maine Public",
+            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUnZFNGdzLXhvMldIcWI1UEhuSkN1RXpGNkhSOEtocG1BQ3ZFNFhieVByNUlpa3N0XzJmSlJtVFFnaGdOVzRWUXBKcHduRXZlMmJVaG9hRU9sYlJ4UnlpVUs2cl9laE9PVjdUUGdJZ0hFU012MUpNdWF2UFpJOG9aRFlKbVpRQWVodWxySlVNMUJyVnBSTTRrS2JaY2E4QWxLTXNLSXJ1cFVhOHppZlBiOVlXelNTenVJaTB4UG9XYjhKTHRZR0h1UjlIeFdBTHgxYW9KdTY0eGo1TDQwOUxPaVRlRGFXVWw4QXc?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUnZFNGdzLXhvMldIcWI1UEhuSkN1RXpGNkhSOEtocG1BQ3ZFNFhieVByNUlpa3N0XzJmSlJtVFFnaGdOVzRWUXBKcHduRXZlMmJVaG9hRU9sYlJ4UnlpVUs2cl9laE9PVjdUUGdJZ0hFU012MUpNdWF2UFpJOG9aRFlKbVpRQWVodWxySlVNMUJyVnBSTTRrS2JaY2E4QWxLTXNLSXJ1cFVhOHppZlBiOVlXelNTenVJaTB4UG9XYjhKTHRZR0h1UjlIeFdBTHgxYW9KdTY0eGo1TDQwOUxPaVRlRGFXVWw4QXc?oc=5"
+      },
+      {
+        "title": "Great Smoky Mountains National Park parking rules and what happens when you don't comply",
+        "reports": 1,
+        "press": [
+          "Knoxville News Sentinel"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Great Smoky Mountains National Park parking rules and what happens when you don't comply",
+            "press": "Knoxville News Sentinel",
+            "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWk02RGtockhkYjhTblJnM1NoOW5fTjNWSmFGU05LU0x4OTc2ZHFzUXZxc2w3Y1BObENueU1mY3M0a080Z3g5aUE1SEJMZnkwOU9Nb1daaXo4QUwzel8xNThCTEVGS192Z1dCd2Uwckx6bGV6bUxMNUNuTFlvVTNDOW42Y2llbXh0bUdxVmVjYnJmQnN6VFhJSWhmeDgwMHZoNFZGWEpPTFF1UXdFQ090czJqNl9nWmU4NnFoNm9hMktVdHctQy1sUk5neDM4OXJ0dGpYaVpGZlBNdV8yeWppQ1dudU1KeDBXalBmel9GNF9Oa2dKdzBZcmZUYlpCQQ?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWk02RGtockhkYjhTblJnM1NoOW5fTjNWSmFGU05LU0x4OTc2ZHFzUXZxc2w3Y1BObENueU1mY3M0a080Z3g5aUE1SEJMZnkwOU9Nb1daaXo4QUwzel8xNThCTEVGS192Z1dCd2Uwckx6bGV6bUxMNUNuTFlvVTNDOW42Y2llbXh0bUdxVmVjYnJmQnN6VFhJSWhmeDgwMHZoNFZGWEpPTFF1UXdFQ090czJqNl9nWmU4NnFoNm9hMktVdHctQy1sUk5neDM4OXJ0dGpYaVpGZlBNdV8yeWppQ1dudU1KeDBXalBmel9GNF9Oa2dKdzBZcmZUYlpCQQ?oc=5"
+      },
+      {
+        "title": "Three trails temporarily closed in Joshua Tree National Park through early 2027",
+        "reports": 1,
+        "press": [
+          "Z107.7 FM Joshua Tree"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Three trails temporarily closed in Joshua Tree National Park through early 2027",
+            "press": "Z107.7 FM Joshua Tree",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdndlQ2lUSTRseVBiNTluN1JrN2pmTFF0VzNMU2lwcklQSjhpbTFXa2laY0FZQklNTFc2VWZzcFU4ZE5IZ0lrc3MzZ01xYlhKNXp6X2JLdEs5X085b0lRVENmaDQ5SmFzaVRCTGtpV0tPQnVfMl8zbWdZTnhDNnNlVmRkRGFDcng0ZjdMbFpYdHdWVHVsZEdsMjg3N1RMZTVvVGc?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdndlQ2lUSTRseVBiNTluN1JrN2pmTFF0VzNMU2lwcklQSjhpbTFXa2laY0FZQklNTFc2VWZzcFU4ZE5IZ0lrc3MzZ01xYlhKNXp6X2JLdEs5X085b0lRVENmaDQ5SmFzaVRCTGtpV0tPQnVfMl8zbWdZTnhDNnNlVmRkRGFDcng0ZjdMbFpYdHdWVHVsZEdsMjg3N1RMZTVvVGc?oc=5"
+      },
+      {
+        "title": "Nevada ranchers say Great Basin National Park is reducing creek water their families have depended on for",
+        "reports": 1,
+        "press": [
+          "The Times of India"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Nevada ranchers say Great Basin National Park is reducing creek water their families have depended on for",
+            "press": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPR2kzOFpuRnNLRGo4dkZEbGtsNFA0enJPX2VqSzJWSWRXUTJmRVhYYWpoWExEcEl4TDlSU1lpQUtQc3hOSFJvTTdPZ3lHRlJGWVMzRWhTSXBId05naG82VjNudGpkZDRRSlpfNTNxMWROb3A3RmthTV9jQ3FxRVdNMTJwOXY3bXkxZnoxU3FhWThmRWlHM0lLLUlkQ1ItLUFNQnoyREUxQ2x4djJMWjZ6alJ3Q0R4RVdTbU5RdDNsYkR4Q0l4WHF5UTA5dGVWa0pxakVZVVM2aWtLZjJVcFdEN2VtdU9wLXlqV21aWTNGWDBVWGFXLS13UUlIRDFhMnJUclM0WHBfTTd6RjN3Y1JaeHNjZUlGLXptLU1nbXM1T3dyanYxZlZmSUNGcnp6eFp2UGRkNGliSjBoNlV1RkZOOUU3c2I5dnJ3Z2s5YnFGZUlLN1EwYkg3TGdKWllFTnFHZFdRb3UwdjRhRnRrOEVV0gH0AkFVX3lxTE5BRHpac0FlcFlxdGpVV0hCbjlyejFPN3ZHZDBtSjItU1IxM0lxM0hyWkxveURENUllel9EQzdLdnZqZlN5RmQ4NDZJa3huQzdiWjVzcnVuenlxa0FfaF8xUlZMdExSRTE0c0hGTUtWUFczRkJGTlN3dG9ickJWMWlWQ0xmMEFXTE9vMXVlZEtEWXp2M1EyX3FkaVBJWWNTaGZTRFJNVUVvZ053S21UWDQ0bkkyVHJ3QnpFcUNtTGlkNkFQbHRZN3lWODlOaEppTTF6Wi1Wcy1COW5QZHpQb05KRmt5WWd5dDBBcERFLXd0dTNhQVZSQ3ZXNVF4dFE3RXpjQjF2bWZjRkM0Wmh4RUltbTRtT2tuNnBSYW96NjlrYWVGYzVDdlNVdWxwZ0lqU3hfZ1M2OTlTc1Z1clRSNWJDRlNhQ0xJODcxTndXWHBzR2FEUXlSbkRBbXEyd2ZGcWkwX3ZxekxXNXVQWFZDRjJTWTBKag?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPR2kzOFpuRnNLRGo4dkZEbGtsNFA0enJPX2VqSzJWSWRXUTJmRVhYYWpoWExEcEl4TDlSU1lpQUtQc3hOSFJvTTdPZ3lHRlJGWVMzRWhTSXBId05naG82VjNudGpkZDRRSlpfNTNxMWROb3A3RmthTV9jQ3FxRVdNMTJwOXY3bXkxZnoxU3FhWThmRWlHM0lLLUlkQ1ItLUFNQnoyREUxQ2x4djJMWjZ6alJ3Q0R4RVdTbU5RdDNsYkR4Q0l4WHF5UTA5dGVWa0pxakVZVVM2aWtLZjJVcFdEN2VtdU9wLXlqV21aWTNGWDBVWGFXLS13UUlIRDFhMnJUclM0WHBfTTd6RjN3Y1JaeHNjZUlGLXptLU1nbXM1T3dyanYxZlZmSUNGcnp6eFp2UGRkNGliSjBoNlV1RkZOOUU3c2I5dnJ3Z2s5YnFGZUlLN1EwYkg3TGdKWllFTnFHZFdRb3UwdjRhRnRrOEVV0gH0AkFVX3lxTE5BRHpac0FlcFlxdGpVV0hCbjlyejFPN3ZHZDBtSjItU1IxM0lxM0hyWkxveURENUllel9EQzdLdnZqZlN5RmQ4NDZJa3huQzdiWjVzcnVuenlxa0FfaF8xUlZMdExSRTE0c0hGTUtWUFczRkJGTlN3dG9ickJWMWlWQ0xmMEFXTE9vMXVlZEtEWXp2M1EyX3FkaVBJWWNTaGZTRFJNVUVvZ053S21UWDQ0bkkyVHJ3QnpFcUNtTGlkNkFQbHRZN3lWODlOaEppTTF6Wi1Wcy1COW5QZHpQb05KRmt5WWd5dDBBcERFLXd0dTNhQVZSQ3ZXNVF4dFE3RXpjQjF2bWZjRkM0Wmh4RUltbTRtT2tuNnBSYW96NjlrYWVGYzVDdlNVdWxwZ0lqU3hfZ1M2OTlTc1Z1clRSNWJDRlNhQ0xJODcxTndXWHBzR2FEUXlSbkRBbXEyd2ZGcWkwX3ZxekxXNXVQWFZDRjJTWTBKag?oc=5"
+      },
+      {
+        "title": "More wildlife killed on busy Jasper highway each year, data shows",
+        "reports": 1,
+        "press": [
+          "CBC"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "More wildlife killed on busy Jasper highway each year, data shows",
+            "press": "CBC",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWd1cXpGRDVkRjRwSGlLd012MUxUY1RoQ2RuU3ZwZDE0SW8zXzFFdnlXSjMtOEJXWnkyOXBRRXZUOGJxT2VZQlBIMHZxLThiYjVNT0NKa0NLMWlhLWNhaVV2MTlCb01NallYQ3ZaWVhaVEp1VnMyMGZDbWpvUG5UODBCNXk3Y3UtcWFVX0lLSG1oUWVOOHRUT1NZcWZFUC1QNUxSag?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWd1cXpGRDVkRjRwSGlLd012MUxUY1RoQ2RuU3ZwZDE0SW8zXzFFdnlXSjMtOEJXWnkyOXBRRXZUOGJxT2VZQlBIMHZxLThiYjVNT0NKa0NLMWlhLWNhaVV2MTlCb01NallYQ3ZaWVhaVEp1VnMyMGZDbWpvUG5UODBCNXk3Y3UtcWFVX0lLSG1oUWVOOHRUT1NZcWZFUC1QNUxSag?oc=5"
+      },
+      {
+        "title": "Colorado Parks and Wildlife to begin winter wildlife survey flights on Western Slope",
+        "reports": 1,
+        "press": [
+          "Kiowa County Press"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Colorado Parks and Wildlife to begin winter wildlife survey flights on Western Slope",
+            "press": "Kiowa County Press",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT205ZUZiZzVWX3dzUHdWb3dEVWVUcHNKd29IdkFZTTdZT3FhLUlJdzVQRHdpdGg4OTNlTFhWUW51SkNlNXVIN3R1aW5IWWVrMDBucUlhSG5NX05MOHNRV0RiZmlFbjZBeHlfVDg5eFprNkg0Z0VHRWZ3LXBySi05WjBoQzZzMWE3Y21RcGpfemthV2Q4SUFkdDhCUnpROGlHMjFMSDNudXJXRFFQbWgzWFB6MXNNQQ?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT205ZUZiZzVWX3dzUHdWb3dEVWVUcHNKd29IdkFZTTdZT3FhLUlJdzVQRHdpdGg4OTNlTFhWUW51SkNlNXVIN3R1aW5IWWVrMDBucUlhSG5NX05MOHNRV0RiZmlFbjZBeHlfVDg5eFprNkg0Z0VHRWZ3LXBySi05WjBoQzZzMWE3Y21RcGpfemthV2Q4SUFkdDhCUnpROGlHMjFMSDNudXJXRFFQbWgzWFB6MXNNQQ?oc=5"
+      },
+      {
+        "title": "Ribbon-Cutting Set for Agoura Hills Wildlife Crossing Wednesday",
+        "reports": 1,
+        "press": [
+          "MyNewsLA.com"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Ribbon-Cutting Set for Agoura Hills Wildlife Crossing Wednesday",
+            "press": "MyNewsLA.com",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTNUNVhjbU5OX0Z4eUgtMDItUDZHWWxPa0E2WGZlcXE1emhaeC1VZmJYTGFXeHM3Rm9LWEhvZkJwaE80XzhtZlhoSEdCYzVmVmJwSnlxSlRfNVlReWk2dVRDRS1DNVhROWRUVGJlaTZBcUdLNDdMR1ExZERxSlY0Ym1lWFk4ejZOdGxQeElITFJzZkxydTBBMHlxVGxReHBVN2lR?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTNUNVhjbU5OX0Z4eUgtMDItUDZHWWxPa0E2WGZlcXE1emhaeC1VZmJYTGFXeHM3Rm9LWEhvZkJwaE80XzhtZlhoSEdCYzVmVmJwSnlxSlRfNVlReWk2dVRDRS1DNVhROWRUVGJlaTZBcUdLNDdMR1ExZERxSlY0Ym1lWFk4ejZOdGxQeElITFJzZkxydTBBMHlxVGxReHBVN2lR?oc=5"
+      },
+      {
+        "title": "Mabira to Become a National Park as Cabinet Hands 32 Forests to Tourism Ministry",
+        "reports": 1,
+        "press": [
+          "Uganda Media Centre"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Mabira to Become a National Park as Cabinet Hands 32 Forests to Tourism Ministry",
+            "press": "Uganda Media Centre",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHhiSTduVnlZRloybktmSkFMemJPVzVzTFJvNG9KUjZDY3hPVVBqVkNxQldydkdqd2d6cVB4U2N1ZGVxSWtPOVhWZ3dWMVdRY3BuVHJHMGJ5SVVMRHRhWWZKMU1oeTlVamQzX3RpeDJiMzhOQlhOSFR0cU1mY1lLU0FlMkhBZ0NfMGFQdGlNbmRCeXVVTmg4d3FFVEVUT1YtcC05Q0lIU1h5WlZFNGpJcnRZTUh4UHl3?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHhiSTduVnlZRloybktmSkFMemJPVzVzTFJvNG9KUjZDY3hPVVBqVkNxQldydkdqd2d6cVB4U2N1ZGVxSWtPOVhWZ3dWMVdRY3BuVHJHMGJ5SVVMRHRhWWZKMU1oeTlVamQzX3RpeDJiMzhOQlhOSFR0cU1mY1lLU0FlMkhBZ0NfMGFQdGlNbmRCeXVVTmg4d3FFVEVUT1YtcC05Q0lIU1h5WlZFNGpJcnRZTUh4UHl3?oc=5"
+      },
+      {
+        "title": "Custer State Park reports vandalized wilderness boundary signs",
+        "reports": 1,
+        "press": [
+          "KOTA Territory News"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Custer State Park reports vandalized wilderness boundary signs",
+            "press": "KOTA Territory News",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlVFOTZzOVk0ZDQtLU9uNnhoY1ZMWkpBaGRRanpfNm00a19PcmZPWEd2SXVuWWpjT045SjRHSjgwaGp2a0YxV1RIeldoTVZVSnBDS1dmVFdjYW9TdlJlMTAxc19neFBaNmd2R3R3SkFYd3d4MFcyUUV0d1dOQnNkamZnX29HSlE0VUJ1MEVEWTh3UnY3WTRRWVM4QmIxd9IBsgFBVV95cUxPVnJMaldEaEdILTZCMEltakgxTUF2LTlSN1dlcjRjYV9ESFpmMlVVYlIxOVBDcFM0YjliMmFHTzdQU0twZ0M5Rm5zTDRpNnNlNVJHZ0c3Qi1WVEVxVm1GNlFjWF9ybW54T2NDYWVrYVU1NkNQT3RtT1lNY0ttWTlBQlBqOXJQZVBwOUFyTFl5Zk5zUUtuN3ZLekRPNmNmanZTeURMZDFVdnBXQ3RSejRPQU1R?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlVFOTZzOVk0ZDQtLU9uNnhoY1ZMWkpBaGRRanpfNm00a19PcmZPWEd2SXVuWWpjT045SjRHSjgwaGp2a0YxV1RIeldoTVZVSnBDS1dmVFdjYW9TdlJlMTAxc19neFBaNmd2R3R3SkFYd3d4MFcyUUV0d1dOQnNkamZnX29HSlE0VUJ1MEVEWTh3UnY3WTRRWVM4QmIxd9IBsgFBVV95cUxPVnJMaldEaEdILTZCMEltakgxTUF2LTlSN1dlcjRjYV9ESFpmMlVVYlIxOVBDcFM0YjliMmFHTzdQU0twZ0M5Rm5zTDRpNnNlNVJHZ0c3Qi1WVEVxVm1GNlFjWF9ybW54T2NDYWVrYVU1NkNQT3RtT1lNY0ttWTlBQlBqOXJQZVBwOUFyTFl5Zk5zUUtuN3ZLekRPNmNmanZTeURMZDFVdnBXQ3RSejRPQU1R?oc=5"
+      },
+      {
+        "title": "Death Valley Closes Main Highway as Flash Flooding Cuts Access to National Park",
+        "reports": 1,
+        "press": [
+          "Rus Tourism News"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Death Valley Closes Main Highway as Flash Flooding Cuts Access to National Park",
+            "press": "Rus Tourism News",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd296SHhzMTc5U0lHbFFpVjdxbFFzcHpOX2pBZ1J1WThUVHhJWUZjd0duMDVwN28wWDJScVFpUTdJdGphSThnSnlGWWxuWHRUbTVlSk5lRDFzekRPXzA2M1duenAtam04eTBSVm5hUWxrV0ZwQlBxWW9PYUtNNEJiQ1pUZVdNcE1lNHpuTHdxd2RDT1Z2NUR2dmlqNVM4WGpqb1Nwd2xYV1JhcjBMUlZZMlNodmtCTHRNdkxRS05IZw?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd296SHhzMTc5U0lHbFFpVjdxbFFzcHpOX2pBZ1J1WThUVHhJWUZjd0duMDVwN28wWDJScVFpUTdJdGphSThnSnlGWWxuWHRUbTVlSk5lRDFzekRPXzA2M1duenAtam04eTBSVm5hUWxrV0ZwQlBxWW9PYUtNNEJiQ1pUZVdNcE1lNHpuTHdxd2RDT1Z2NUR2dmlqNVM4WGpqb1Nwd2xYV1JhcjBMUlZZMlNodmtCTHRNdkxRS05IZw?oc=5"
+      },
+      {
+        "title": "Six Southern African Conservation Areas Get A Funding Boost",
+        "reports": 1,
+        "press": [
+          "2oceansvibe News"
+        ],
+        "outletCount": 1,
+        "articles": [
+          {
+            "title": "Six Southern African Conservation Areas Get A Funding Boost",
+            "press": "2oceansvibe News",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0FCVG9XQ0JPeU55djZINUtKdzI0THVhelZ4RkN2Qk9udDQwVVZ0djNWbHYySVRZWVlxeEdCSEl2MExqRDV6UEY1Nm52NzRYOWw1VDh4U2U3c0NIUHRpbWxtbmlpUjM0bDhYVThyZDdUMXFzakJoWTFHOUtkWlhsTzlRdXpfRUtzczctVzdURkptZTlFSlRaSDItY1pLVkRxLXlFNHI3SjYtd0pERlN1Rg?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0FCVG9XQ0JPeU55djZINUtKdzI0THVhelZ4RkN2Qk9udDQwVVZ0djNWbHYySVRZWVlxeEdCSEl2MExqRDV6UEY1Nm52NzRYOWw1VDh4U2U3c0NIUHRpbWxtbmlpUjM0bDhYVThyZDdUMXFzakJoWTFHOUtkWlhsTzlRdXpfRUtzczctVzdURkptZTlFSlRaSDItY1pLVkRxLXlFNHI3SjYtd0pERlN1Rg?oc=5"
       }
     ]
   }
