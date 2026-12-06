@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T02:37:36+09:00",
- "total": 58908,
+ "generatedAt": "2026-12-06T00:49:30+09:00",
+ "total": 58534,
  "fields": [
   "date",
   "park",
@@ -21,43 +21,43 @@
  "years": [
   {
    "year": "2026",
-   "count": 16651,
-   "sizeKB": 3407
+   "count": 16497,
+   "sizeKB": 3376
   },
   {
    "year": "2025",
-   "count": 11536,
-   "sizeKB": 2351
+   "count": 11461,
+   "sizeKB": 2336
   },
   {
    "year": "2024",
-   "count": 6814,
-   "sizeKB": 1386
+   "count": 6777,
+   "sizeKB": 1379
   },
   {
    "year": "2023",
-   "count": 5401,
-   "sizeKB": 1099
+   "count": 5369,
+   "sizeKB": 1092
   },
   {
    "year": "2022",
-   "count": 3062,
-   "sizeKB": 617
+   "count": 3042,
+   "sizeKB": 613
   },
   {
    "year": "2021",
-   "count": 2940,
-   "sizeKB": 591
+   "count": 2926,
+   "sizeKB": 588
   },
   {
    "year": "2020",
-   "count": 2417,
-   "sizeKB": 489
+   "count": 2386,
+   "sizeKB": 483
   },
   {
    "year": "2019",
-   "count": 1907,
-   "sizeKB": 386
+   "count": 1902,
+   "sizeKB": 385
   },
   {
    "year": "2018",
@@ -71,12 +71,12 @@
   },
   {
    "year": "2016",
-   "count": 1345,
-   "sizeKB": 268
+   "count": 1341,
+   "sizeKB": 267
   },
   {
    "year": "2015",
-   "count": 1142,
+   "count": 1141,
    "sizeKB": 225
   },
   {
@@ -86,7 +86,7 @@
   },
   {
    "year": "2013",
-   "count": 475,
+   "count": 474,
    "sizeKB": 92
   },
   {
@@ -223,8 +223,8 @@
   "월악산",
   "무등산",
   "팔공산",
-  "오대산",
   "다도해해상",
+  "오대산",
   "월출산",
   "금정산",
   "변산반도",
