@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T04:59:50+09:00",
- "total": 58813,
+ "generatedAt": "2026-12-10T08:59:47+09:00",
+ "total": 58935,
  "fields": [
   "date",
   "park",
@@ -21,8 +21,8 @@
  "years": [
   {
    "year": "2026",
-   "count": 16776,
-   "sizeKB": 3433
+   "count": 16898,
+   "sizeKB": 3457
   },
   {
    "year": "2025",
