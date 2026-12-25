@@ -1,9 +1,9 @@
 {
   "month": "2026-12",
-  "days": 24,
+  "days": 25,
   "from": "2026-12-01",
-  "to": "2026-12-24",
-  "generatedAt": "2026-12-24T16:26:29.155Z",
+  "to": "2026-12-25",
+  "generatedAt": "2026-12-25T17:41:44.791Z",
   "kr": {
     "rows": [
       {
@@ -2430,7 +2430,7 @@
     "rows": [
       {
         "title": "National Park Service to offer 5 free admission days to US residents in 2027",
-        "reports": 75,
+        "reports": 78,
         "press": [
           "ABC30 Fresno",
           "NBC Montana",
@@ -2497,9 +2497,11 @@
           "The Kathmandu Post",
           "NewsBreak: Local News & Alerts",
           "Men's Journal",
-          "Sarawak Tribune"
+          "Sarawak Tribune",
+          "The Union Democrat",
+          "https://deeparrival.com/"
         ],
-        "outletCount": 66,
+        "outletCount": 68,
         "articles": [
           {
             "title": "National Park Service to offer 5 free admission days to US residents in 2027",
