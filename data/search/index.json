@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T00:28:48+09:00",
- "total": 59209,
+ "generatedAt": "2026-12-26T22:41:55+09:00",
+ "total": 58690,
  "fields": [
   "date",
   "park",
@@ -21,43 +21,43 @@
  "years": [
   {
    "year": "2026",
-   "count": 17503,
-   "sizeKB": 3584
+   "count": 17195,
+   "sizeKB": 3521
   },
   {
    "year": "2025",
-   "count": 11381,
-   "sizeKB": 2319
+   "count": 11329,
+   "sizeKB": 2309
   },
   {
    "year": "2024",
-   "count": 6695,
-   "sizeKB": 1363
+   "count": 6617,
+   "sizeKB": 1347
   },
   {
    "year": "2023",
-   "count": 5296,
-   "sizeKB": 1077
+   "count": 5269,
+   "sizeKB": 1072
   },
   {
    "year": "2022",
-   "count": 3016,
-   "sizeKB": 607
+   "count": 3003,
+   "sizeKB": 605
   },
   {
    "year": "2021",
-   "count": 2912,
-   "sizeKB": 586
+   "count": 2911,
+   "sizeKB": 585
   },
   {
    "year": "2020",
-   "count": 2377,
-   "sizeKB": 481
+   "count": 2373,
+   "sizeKB": 480
   },
   {
    "year": "2019",
-   "count": 1873,
-   "sizeKB": 379
+   "count": 1845,
+   "sizeKB": 373
   },
   {
    "year": "2018",
@@ -71,12 +71,12 @@
   },
   {
    "year": "2016",
-   "count": 1337,
-   "sizeKB": 267
+   "count": 1336,
+   "sizeKB": 266
   },
   {
    "year": "2015",
-   "count": 1138,
+   "count": 1137,
    "sizeKB": 224
   },
   {
@@ -86,8 +86,8 @@
   },
   {
    "year": "2013",
-   "count": 472,
-   "sizeKB": 91
+   "count": 468,
+   "sizeKB": 90
   },
   {
    "year": "2012",
@@ -101,7 +101,7 @@
   },
   {
    "year": "2010",
-   "count": 261,
+   "count": 260,
    "sizeKB": 50
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "year": "2008",
-   "count": 157,
+   "count": 156,
    "sizeKB": 30
   },
   {
